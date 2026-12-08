@@ -54,6 +54,12 @@ writing instructions, and the first v1.1 study's readiness protocol. These are
 research plans; its synthetic document checks add no measured result to the
 table above. Current release research remains authoritative in this index.
 
+The [2026-12-08 v1.1 readiness inventory](v1.1/readiness-inventory-2026-12-08.md)
+(generated read-only by [`scripts/v11_readiness_inventory.py`](../../scripts/v11_readiness_inventory.py))
+audits development fixtures, contracts, runtime adapters, and verifiers and
+records the current v1.1 study state as `NOT_READY_TO_EXECUTE`, adding no
+measured experimental result.
+
 | Evidence class | What it answers | Mutability | Source |
 |---|---|---|---|
 | Frozen replay | Does the implemented policy reproduce the preregistered result and safety gate? | Fixtures and hashes are immutable for the release | `evals/` plus the reports linked above |
